@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0b0e13;
+  --color-side: #0f131a;
+  --color-panel: #141a22;
+  --color-inset: #10151c;
+  --color-deep: #06080c;
+  --color-raise: #1a212b;
+  --color-sel: #1a2230;
+  --color-line: #1e2631;
+  --color-line2: #2a3442;
+  --color-fg: #e7ecf2;
+  --color-fg2: #b5c0cd;
+  --color-muted: #8a96a6;
+  --color-faint: #6f7b8b;
+  --color-ok: #4fd08c;
+  --color-ok-line: #2f8f5c;
+  --color-ok-dim: #1d4a33;
+  --color-ok-bg: #12261c;
+  --color-warn: #f0b54a;
+  --color-warn-line: #8a6420;
+  --color-warn-dim: #5a4520;
+  --color-warn-bg: #2b2110;
+  --color-bad: #ff8f87;
+  --color-bad-soft: #ffb3ad;
+  --color-bad-line: #8a3a36;
+  --color-bad-dim: #5a2226;
+  --color-bad-bg: #2a1416;
+  --color-blue: #2f6fed;
+  --color-blue-bg: #16233d;
+  --color-link: #7fb0ff;
+  --color-go: #2f6fed;
+  --color-danger: #c4352e;
+  --font-sans: Inter, "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+input[type="range"] {
+  accent-color: var(--color-blue);
+  width: 100%;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-link);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-line2);
+  border-radius: 5px;
+}

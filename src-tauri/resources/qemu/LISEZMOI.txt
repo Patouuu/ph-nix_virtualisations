@@ -1,0 +1,1 @@
+QEMU est copie ici par scripts/preparer-qemu.ps1 puis integre a l installateur.

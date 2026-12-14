@@ -1,0 +1,7 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+*.log
+src-tauri/resources/qemu/*
+!src-tauri/resources/qemu/LISEZMOI.txt
